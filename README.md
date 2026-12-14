@@ -861,10 +861,6 @@ If you find this repository useful:
 
 Every contribution, project, and shared idea can help extend the value of scientific knowledge.
 
-### Suggested GitHub Topics
-
-`nasa` `nasa-documentation` `documentation` `manuals` `science` `education` `stem` `aerospace` `space-exploration` `engineering` `scientific-research` `artificial-intelligence` `ai` `llm` `ai-training` `rag` `mcp` `machine-learning` `robotics` `earth-science` `satellite-data` `open-knowledge`
-
 ---
 
 **Disclaimer:** This is an independent documentation collection and is not an official NASA publication, website, or affiliated project. NASA names, marks, documents, and third-party materials remain subject to their respective rights and usage policies. Always consult original sources for authoritative information and applicable terms of use.
